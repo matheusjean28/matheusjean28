@@ -4,7 +4,7 @@ Desenvolvedor no Brasil. Construo **APIs em C# / .NET**, **interfaces em React**
 
 Disponível para projetos freelance.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=3fb950)](https://www.linkedin.com/in/matheus-jean-6b909a1b6)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=3fb950)](https://www.linkedin.com/in/matheus-jean-devmatth-6b909a1b6)
 [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-0d1117?style=flat-square&logo=netlify&logoColor=3fb950)](https://devmatth.netlify.app)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-0d1117?style=flat-square&logo=whatsapp&logoColor=3fb950)](https://wa.me/5515997220646?text=Ol%C3%A1%20Matheus,%20vim%20pelo%20GitHub!)
 
